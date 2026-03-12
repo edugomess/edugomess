@@ -63,14 +63,7 @@
 </div>
 
 
-<div align="center">
- 
 
-  <a href="https://github.com/Becero?tab=repositories">
-    <img
-      src="https://github-readme-stats-alpha-ashen.vercel.app/api/top-langs/?username=edugomess&langs_count=10&layout=compact&theme=algolia"
-      alt="Linguagens mais utilizadas"
-    />
   
 
 
