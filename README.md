@@ -67,12 +67,4 @@
   
 
 
-  <a href="https://github.com/edugomess?tab=repositories">
-    <img
-      src="https://github-readme-stats-alpha-ashen.vercel.app/api?username=edugomess&count_private=true&show_icons=true&hide=issues&theme=algolia"
-      alt="Status do GitHub"
-    />
-  </a>
-</div>
 
-<hr />
