@@ -15,7 +15,7 @@
 
 Hoje meu foco está em **inteligência artificial**, **soluções enterprise** e **desenvolvimento de aplicações**. Sou Technical Account Manager na **Sauter**, o primeiro parceiro oficial da Anthropic no Brasil, onde conduzo projetos de fundação, migração e suporte de **Claude** em clientes, treinamentos e agendas técnicas e executivas. Também desenvolvo sistemas próprios e produtos sob medida.
 
-Minha base vem de cerca de 16 anos em infraestrutura de TI, segurança e operações críticas (comecei como SRE). Essa bagagem dá sustentação às soluções de IA que entrego. Sou certificado pela Anthropic e atuo como palestrante técnico.
+Minha base vem de cerca de 16 anos em infraestrutura de TI, segurança e operações críticas (comecei como SRE). Essa bagagem dá sustentação às soluções de IA que entrego. Sou certificado pela Anthropic e atuo como palestrante técnico em IA e Segurança.
 
 ## Áreas de atuação
 
